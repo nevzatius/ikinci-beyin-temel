@@ -1,5 +1,18 @@
 # Asistana ne yazabilirim?
 
+## Videodaki kısa komutlar
+
+Kendi çalışma klasörümde kullandığım bazı kısayolların bu paketteki karşılıkları aşağıda. Bunları sohbet mesajı olarak yazabilirsin. Uygulaman eğik çizgiyi kendi komut menüsü için ayırıyorsa sağdaki cümleyi kullan.
+
+| Kısayol | Aynı işi yapan mesaj |
+| --- | --- |
+| `/sor İlk işimde neye karar verdim?` | Notlarımda ara, ilk işimle ilgili kararı kaynağıyla göster. |
+| `/beyin devam` | Kaldığım yerden devam edelim. |
+| `/bugun` | Bugün için tek bir öncelik öner. |
+| `/beyin görev ekle: Taslağı oku` | Taslağı okumayı görevlerime ekle. |
+
+## Günlük mesajlar
+
 Bunlar doğal dilde örnek mesajlar. Komut eklentisi gerekmez. Önce proje klasörünü aç. Claude Code için Sonnet ve orta çaba, Antigravity için Gemini Flash ve düşük çaba, Codex için varsayılan model ve düşük çaba yeterli.
 
 | Amaç | Mesaj |

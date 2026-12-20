@@ -8,6 +8,8 @@ Bu klasör tek çalışma alanıdır. Yalnızca kullanıcının istediği işi y
 
 ## Günlük kullanım
 
+Sohbete düz metin olarak ulaşırsa /sor ifadesini kayıt arama, /beyin ifadesini ardından gelen hafıza isteği, /bugun ifadesini günlük öncelik isteği olarak yorumla. Bunları kabukta çalıştırma.
+
 - “Devam” dendiğinde önce hafiza/Last-Session.md, sonra orada bağlı proje ve ilgili açık görevi oku. Neyi bitirdik, sırada ne var, şimdi ne yapabiliriz? En çok üç cümleyle yanıtla. Kayıt yoksa bunu belirt ve ilk işi sor.
 - “Kaydet” dendiğinde ilgili projeyi veya notu bul. Yeni bir konuysa notlar/ altında kısa bir Markdown dosyası oluştur. Tarih, özet, çıkarım ve kaynağı yaz. Kaynak kullanıcıysa “kullanıcı anlatımı” yaz. INDEX.md dosyasına tek bir göreli bağlantı ekle.
 - “Görev ekle” ve “Görevi bitir” için hafiza/Gorevler.md içindeki kutuları kullan. “Karar” için hafiza/Kararlar.md dosyasına tarih ve gerekçe ekle. Aynı işi iki kez yazma.
