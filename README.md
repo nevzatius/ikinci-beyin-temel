@@ -4,19 +4,19 @@
 
 Bu paket, yeni bir sohbette yaptığın işi baştan anlatmak zorunda kalmaman için hazırlandı. Asistanın dün ne yaptığını ve bugün nereden başlayacağını kendi bilgisayarındaki metin dosyalarından okur. Aynı klasörü Claude Code, Antigravity ve Codex ile kullanabilirsin.
 
-[ZIP olarak indir](https://github.com/nevzatius/ikinci-beyin-temel/archive/refs/heads/main.zip) · [İlk görüşme](KURULUM.md) · [Komutlar](KOMUTLAR.md) · [Windows araçları](#windows-araçları)
+[ZIP olarak indir](https://github.com/nevzatius/ikinci-beyin-temel/archive/refs/heads/main.zip) · [İlk görüşme](KURULUM.md) · [İlk hafta](ILK-HAFTA.md) · [10 komut](REHBER.md) · [Yedekleme](YEDEKLEME.md) · [Windows araçları](#windows-araçları)
 
 ## Tek bağlantıyla başla
 
 Bilgisayarında boş bir klasör aç. Dosyalara erişebilen bir asistana aşağıdaki mesajı gönder.
 
-> https://github.com/nevzatius/ikinci-beyin-temel adresindeki README ve kurulum dosyalarını incele. İçeriği ve izin ihtiyacını kısaca özetle. Bu boş klasöre yalnızca şablon dosyalarını indir, Git bağlantısı kurma. Dosya varsa üzerine yazma. AGENTS.md ve KURULUM.md dosyalarını oku. İlk görüşmeyi tek tek sorularla başlat. İlk işimi seçince üç satır not yazmama yardım et.
+> https://github.com/nevzatius/ikinci-beyin-temel adresindeki README ve kurulum dosyalarını incele. İçeriği ve izin ihtiyacını kısaca özetle. Bu boş klasöre şablonu rehberleriyle birlikte indir. Git bağlantısı kurma, yedekleme betiğini kurulumda çalıştırma. Dosya varsa üzerine yazma. AGENTS.md ve KURULUM.md dosyalarını oku. İlk görüşmeyi tek tek sorularla başlat. İlk işimi seçince üç satır not yazmama yardım et.
 
 Asistan internet veya dosya izni isterse hedef klasörü kontrol et. Bağlantıyı açamıyorsa yukarıdaki ZIP’i indir, arşivden çıkar ve README.md ile hafiza klasörünün yan yana durduğu klasörü aç. ZIP’in içinden çalışmaya başlama.
 
 ## Hangi aracı kullanıyorsun?
 
-Seçtiğin uygulamanın kurulu ve oturumunun açık olması yeterli. Şablon için Python, eklenti, MCP ya da yönetici izni gerekmez. Model erişimi ve ücretlendirme kullandığın uygulamaya bağlıdır.
+Seçtiğin uygulamanın kurulu ve oturumunun açık olması yeterli. İlk kurulum için Python, eklenti, MCP ya da yönetici izni gerekmez. Model erişimi ve ücretlendirme kullandığın uygulamaya bağlıdır.
 
 | Araç | Çıkardığın klasörü bağla | İlk mesaj |
 | --- | --- | --- |
@@ -34,6 +34,27 @@ Seçtiğin uygulamanın kurulu ve oturumunun açık olması yeterli. Şablon iç
 4. Yeni bir sohbet aç. İstersen başka bir araca geç. **Aynı klasörü seç** ve “AGENTS.md dosyasını oku. Kaldığımız yerden devam edelim.” yaz.
 
 Örneğin dün “İki giriş cümlesi yazacağım” dediysen bugün asistan o işi hatırlatmalı. İleride her gün “Bugün neye odaklanayım?” diyebilirsin.
+
+## İlk haftanda neler yapabilirsin?
+
+[İlk hafta rehberinde](ILK-HAFTA.md) bir hedefi yedi küçük adımla ilerlet. Aşağıdaki mesajları sohbet kutusuna yaz. Uygulaman eğik çizgiyi kendi menüsüne ayırıyorsa “REHBER.md dosyasını kullan, haftamı değerlendir” gibi normal bir cümle yeterli.
+
+| İhtiyacın | Deneyebileceğin mesaj |
+| --- | --- |
+| Öğrenmek | `/ogren Fotoğrafta ışığı bir örnekle anlat.` |
+| Öncelik seçmek | `/bugun Yarım saatim var.` |
+| Dağınık fikirleri toplamak | `/inbox Yürüyüşe çık, belki bir fotoğraf albümü yaparım.` |
+| Hatırladıklarını ölçmek | `/sinav Son notumdan üç soru sor.` |
+| Bir kaynağı saklamak | `/kaynak-ekle Bu metinden bir öneri çıkar.` |
+| Kurulum öncesi incelemek | `/guvenlik Bu GitHub deposunu çalıştırmadan incele.` |
+| Disk alanı açmak | `/temizlik Nelerin yer kapladığını bulalım.` |
+| Bağlantıyı iyileştirmek | `/wifi Yan odada bağlantım yavaşlıyor.` |
+| Haftayı değerlendirmek | `/haftalik Neyi tamamladım, nerede takıldım?` |
+| Kayıtları korumak | `/yedekle Yerel yedek oluştur ve kontrol et.` |
+
+[Komutların çalışma biçimi](REHBER.md) · [Diğer sohbet örnekleri](KOMUTLAR.md) · [Güvenlik kontrol listesi](GUVENLIK.md)
+
+**Daha önce kurduysan** [verilerini koruyarak güncelle](YEDEKLEME.md#yeni-sürüme-geçiş). Günlük kullanımda Python gerekmez. İsteğe bağlı ZIP aracı için Python 3.9+ gerekir. [Elle yedekleme](YEDEKLEME.md#python-yoksa) da mümkün.
 
 ## Nerede ne var?
 
@@ -58,6 +79,6 @@ Seçtiğin uygulamanın kurulu ve oturumunun açık olması yeterli. Şablon iç
 
 ## Gizlilik ve güvenlik
 
-Bu şablon düz metinden oluşur. Otomatik çalışan betik, kurulum kancası ve telemetri içermez. Bir yapay zekâ uygulaması okuduğu içeriği kendi hizmetine iletebilir. Hassas bilgileri ekleme. İzinleri ve dosya değişikliklerini kontrol et. Kendi dolu klasörünü herkese açık bir depoya gönderme. Özellikle Git ile klonladıysan takibe alınmış dosyaları .gitignore korumaz. Yerel kullanım için ZIP önerilir.
+Şablonda Markdown rehberleri ve yalnızca istendiğinde çalıştırılan yerel bir [yedekleme betiği](araclar/yedekle.py) var. Paket kendiliğinden çalışmaz ve kullanım verisi toplamaz. Bir yapay zekâ uygulaması okuduğu içeriği kendi hizmetine iletebilir. Hassas bilgileri ekleme. İzinleri ve dosya değişikliklerini kontrol et. Kendi dolu klasörünü herkese açık bir depoya gönderme. Özellikle Git ile klonladıysan takibe alınmış dosyaları .gitignore korumaz. Yerel kullanım için ZIP önerilir.
 
 [Hazırlayanın GitHub profili](https://github.com/nevzatius)

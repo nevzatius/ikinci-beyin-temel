@@ -1,5 +1,7 @@
 # Asistana ne yazabilirim?
 
+[On komutun kullanım rehberi](REHBER.md) · [İlk hafta planın](ILK-HAFTA.md) · [Yedekleme ve geri alma](YEDEKLEME.md)
+
 ## Videodaki kısa komutlar
 
 Kendi çalışma klasörümde kullandığım bazı kısayolların bu paketteki karşılıkları aşağıda. Bunları sohbet mesajı olarak yazabilirsin. Uygulaman eğik çizgiyi kendi komut menüsü için ayırıyorsa sağdaki cümleyi kullan.
@@ -8,7 +10,7 @@ Kendi çalışma klasörümde kullandığım bazı kısayolların bu paketteki k
 | --- | --- |
 | `/sor İlk işimde neye karar verdim?` | Notlarımda ara, ilk işimle ilgili kararı kaynağıyla göster. |
 | `/beyin devam` | Kaldığım yerden devam edelim. |
-| `/bugun` | Bugün için tek bir öncelik öner. |
+| `/bugun` | Bugün için en fazla üç öncelik öner ve ilkini seç. |
 | `/beyin görev ekle: Taslağı oku` | Taslağı okumayı görevlerime ekle. |
 
 ## Günlük mesajlar

@@ -3,12 +3,12 @@
 Bu görüşme bir sohbet içinde yapılır. Asistan her seferinde tek soru sorar. Gerçek ad, hesap veya özel bilgi gerekmez. İstediğin soruyu geçebilirsin.
 
 1. Sana nasıl hitap edeyim? Takma ad yeterli.
-2. Önümüzdeki bir ayda hangi konuda ilerlemek istiyorsun?
+2. Önümüzdeki bir ayda hangi konuda ilerlemek istiyorsun? Kendi hedefini söyleyebilir veya öğrenme, içerik üretme, proje geliştirme ve günlük düzen gibi bir alan seçebilirsin.
 3. Bir oturumda yaklaşık kaç dakika ayırabilirsin?
 4. Nasıl yardımcı olayım? Örneğin kısa bir kontrol listesi mi, örnekli açıklama mı?
 5. Bugün üzerinde çalışacağımız tek iş ne olsun?
 
-Asistan yanıtları kısaca özetlesin. Hedefe ve süreye uygun bir ilk adım önersin. “Bu özeti ve seçtiğin işi bu klasöre kaydedeyim mi?” diye sorsun. Onay yoksa dosya yazmasın. Onay varsa yalnızca verilen tercihleri hafiza/Core.md içine eklesin ve projeler/ilk-is.md başlığını seçilen işe uyarlasın. Soruları atlayan kullanıcı için “Kurulum tamamlandı” ve tarih yeterlidir.
+Asistan yanıtları kısaca özetlesin. Kullanıcının amacına uygun bir [komut](REHBER.md) önersin. Örneğin ders çalışıyorsa /sinav, dağınık fikirleri varsa /inbox, süre kısıtlıysa /bugun. Kalan komutları kapatmasın ve varsayımları profile eklemesin. Hedefe ve süreye uygun bir ilk adım önersin. “Bu özeti ve seçtiğin işi bu klasöre kaydedeyim mi?” diye sorsun. Onay yoksa dosya yazmasın. Onay varsa yalnızca verilen tercihleri hafiza/Core.md içine eklesin ve projeler/ilk-is.md başlığını seçilen işe uyarlasın. Soruları atlayan kullanıcı için “Kurulum tamamlandı” ve tarih yeterlidir.
 
 ## İlk görev · Üç satır
 

@@ -7,3 +7,8 @@ INDEX.md
 *.log
 .DS_Store
 Thumbs.db
+
+inbox/
+yedekler/
+*.zip
+__pycache__/

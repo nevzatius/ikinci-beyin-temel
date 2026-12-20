@@ -1,0 +1,5 @@
+# Gelen notlar
+
+## Bekleyenler
+
+## İşlenenler
