@@ -1,0 +1,9 @@
+# Yerel değişiklikler için ek koruma. Takip edilmiş dosyaları gizlemez.
+hafiza/
+notlar/
+projeler/
+INDEX.md
+.env*
+*.log
+.DS_Store
+Thumbs.db
